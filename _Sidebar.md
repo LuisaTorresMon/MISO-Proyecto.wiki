@@ -8,6 +8,7 @@
 ----------
 ### Documentación
 * [Acta de constitución](Acta-de-constitución-del-proyecto)
+* [Documento del alcance]()
 ----------
 ### Videos
 * [Semana 1](https://uniandes.voicethread.com/myvoice/thread/28576589/162033650)
