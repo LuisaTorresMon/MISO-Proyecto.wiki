@@ -1,4 +1,4 @@
-## Bienvenidos a la wiki del grupo 19 del Proyecto ABCCall!
+## Bienvenidos a la wiki del grupo 19 del Proyecto ABCall!
 ### Integrantes
 
 | Nombre                      | Correo                       |
