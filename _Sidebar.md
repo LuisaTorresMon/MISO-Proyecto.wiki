@@ -9,6 +9,10 @@
 ### Documentación
 * [Acta de constitución](Acta-de-constitución-del-proyecto)
 * [Documento del alcance](Documento-del-alcance)
+* [Objetivos, restricciones y requisitos de calidad]()
+* [Estrategia de pruebas]()
+* [Visión de arquitectura]()
 ----------
 ### Videos
 * [Semana 1](https://uniandes.voicethread.com/myvoice/thread/28576589/162033650)
+* [Semana 2]()
