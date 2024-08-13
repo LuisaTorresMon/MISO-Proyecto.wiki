@@ -9,7 +9,7 @@
 ### Documentación
 * [Acta de constitución](Acta-de-constitución-del-proyecto)
 * [Documento del alcance](Documento-del-alcance)
-* [Objetivos, restricciones y requisitos de calidad]()
+* [Objetivos, restricciones y requisitos de calidad](Objetivos,-restricciones-y-requisitos-de-calidad)
 * [Estrategia de pruebas]()
 * [Visión de arquitectura]()
 ----------
