@@ -2,7 +2,7 @@
 
 ### EDT en formato de árbol
 
-![image](https://github.com/user-attachments/assets/9326678c-9138-4e38-996f-870dcd439c4c)
+![image](https://github.com/user-attachments/assets/af7ce92f-369d-47d6-b034-ee8f04a080cb)
 
 [Link de Miro de la EDT](https://miro.com/app/board/uXjVKqJbaJo=/?share_link_id=591971644771)
 
@@ -18,7 +18,7 @@ ABCall
         1.3.1. Avances
 2. Análisis	
    2.1. Definición de requerimientos funcionales	
-   2.2. Definición de requerimientos funcionales	
+   2.2. Definición de requerimientos no funcionales	
 3. Diseño y arquitectura	
    3.1. Definición del alcance	
    3.2. Backlog de arquitectura	
