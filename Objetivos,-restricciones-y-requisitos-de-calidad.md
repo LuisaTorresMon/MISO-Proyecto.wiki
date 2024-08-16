@@ -71,7 +71,7 @@
 
 | **004**| **Requisito de calidad**                                                                |
 |-----|-------------------------------------------------------------------------------------|
-|  **Objetivos de negocio**  | El sistema de gestión de clientes debe garantizar una alta disponibilidad en todos los canales de comunicación posible, ofreciendo un servicio 7*24*365 |
+|  **Objetivos de negocio**  | El sistema de gestión de clientes debe garantizar una alta disponibilidad en todos los canales de comunicación posible, ofreciendo un servicio 7/24/365 |
 |  **Justificación del requisito**  | Ofrecer un servicio ininterrumpido 7/24/365, garantiza que los clientes puedan obtener soporte y realizar transacciones sin importar la hora y el dia, además de esta alta disponibilidad puede ser un diferenciador competitivo frente a otras opciones |
 
 | **005**| **Requisito de calidad**                                                                |
