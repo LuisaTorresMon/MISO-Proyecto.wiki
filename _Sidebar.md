@@ -10,8 +10,8 @@
 * [Acta de constitución](Acta-de-constitución-del-proyecto)
 * [Documento del alcance](Documento-del-alcance)
 * [Objetivos, restricciones y requisitos de calidad](Objetivos,-restricciones-y-requisitos-de-calidad)
-* [Estrategia de pruebas]()
-* [Visión de arquitectura]()
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EUDoMc40XvlGmXbgw1MD9XsBTEBoUZROHjRdY0ptdZ9vbA?e=Rv49e4)
+* [Visión de arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/k_maldonadod_uniandes_edu_co/Een1pcO4akRAqigzREbgI_sBiud4715XUl3V-hq7IwHMeg?e=qeOlY6)
 ----------
 ### Videos
 * [Semana 1](https://uniandes.voicethread.com/myvoice/thread/28576589/162033650)
