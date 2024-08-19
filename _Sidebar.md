@@ -15,4 +15,4 @@
 ----------
 ### Videos
 * [Semana 1](https://uniandes.voicethread.com/myvoice/thread/28576589/162033650)
-* [Semana 2]()
+* [Semana 2](https://uniandes.voicethread.com/myvoice/thread/28632537/162373321)
