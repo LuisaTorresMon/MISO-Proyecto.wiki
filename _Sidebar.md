@@ -14,6 +14,7 @@
 * [Visión de arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/k_maldonadod_uniandes_edu_co/Een1pcO4akRAqigzREbgI_sBiud4715XUl3V-hq7IwHMeg?e=qeOlY6)
 * [Escenarios de calidad]()
 * [Historias de usuario]()
+* [Refinamiento de la estrategia de pruebas]()
 * [Frameworks y ambientes]()
 ----------
 ### Videos
