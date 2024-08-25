@@ -14,7 +14,7 @@
 * [Visión de arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/k_maldonadod_uniandes_edu_co/Een1pcO4akRAqigzREbgI_sBiud4715XUl3V-hq7IwHMeg?e=qeOlY6)
 * [Escenarios de calidad](Escenarios-de-calidad)
 * [Historias de usuario](https://proyecto-grupo-19.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
-* [Refinamiento de la estrategia de pruebas]()
+* [Refinamiento de la estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/ETxqWO6xKSJKjexg2qkA3YIBdsa6l_GP54ae9PhN_1zQHw?e=ZeNJ6D)
 * [Frameworks y ambientes](Frameworks-y-ambientes)
 ----------
 ### Videos
