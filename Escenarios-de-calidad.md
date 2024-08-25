@@ -1,2 +1,9 @@
 ## atributos de calidad (ASR)
 
+|Atributo de calidad|Situación en que aplica este atributo de calidad|
+|:----|:----|
+|Latencia|**Como** agente, **cuando** ingrese el número de documento del cliente **dado que** el sistema opera en hora pico, **quiero** que ver el indicador de prioridad del cliente **para** ver la importancia estratégica del mismo, **esto debe suceder** en menos de 1.5 segundos.|
+|Latencia|**Como** cliente de ABCall, **cuando** accedo al sistema para ver el detalle de mi facturación del último mes, **dado que** el sistema funciona en condiciones óptimas, **quiero** que poder ver la información de la factura, **para** revisar mis gastos de manera eficiente sin tener que esperar,**esto debe sucede**r en menos de dos segundos.|
+|Latencia|**Como**cliente de ABCall, **cuando** necesito generar un reporte prioritario, **dado que** el sistema funciona en condiciones óptimas, **quiero** generar y enviar el reporte **para** tener tiempo suficiente para revisar la información, **esto debe suceder** en menos de 2 segundos.|
+|Escalabilidad|**Como**cliente de ABCall, **cuando** el sistema pase de procesar 100 a 500 incidentes, **dado** que el sistema opera en hora pico, **quiero** que el sistema escale automáticamente **para** gestionar este incremento sin pérdida de llamadas ni reducción de la calidad del servicio, **esto debe suceder** en menos de un minuto.|
+|Escalabilidad|**Como** cliente de ABCall, **cuando** accedo al sistema para ver el detalle de mi facturación del último mes, **dado** que el sistema presenta una alta cantidad de transacciones, **quiero** que el sistema escale para seguir manteniendo un tiempo optimo a la hora de generar una factura, **esto debe suceder** en menos de dos minutos.|
