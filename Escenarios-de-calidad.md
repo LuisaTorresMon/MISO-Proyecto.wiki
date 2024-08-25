@@ -16,3 +16,46 @@
 |Integridad|**Como** usuario, **cuando** se haga un registro de un incidente **dado que** el sistema opera normalmente, **quiero** que solo yo pueda ver y modificar su contenido **para** garantizar que el incidente cumpla su propósito **esto debe suceder** el 100% de las veces.|
 |Confidencialidad|**Como** usuario, **cuando** se haga un registro **dado que** el sistema opera normalmente, **quiero** que los datos almacenados sean los he que definido en el formulario **para** garantizar la confidencialidad de los mismos, **esto debe suceder** el 100% de las veces.|
 |Confidencialidad|**Como** cliente de ABCall, **cuando** se haga un registro de un incidente **dado que** el sistema opera normalmente, **quiero** que solo las personas autorizadas puedan ver su contenido **para** garantizar la privacidad de los mismos **esto debe suceder** el 100% de las veces.|
+
+![image](https://github.com/user-attachments/assets/4f4a355a-9df9-45c8-9039-204669d142ae)
+
+![image](https://github.com/user-attachments/assets/a71a2071-94ca-495a-bb6b-68f9538a0a3a)
+
+![image](https://github.com/user-attachments/assets/7cb3c49c-f0ab-4c44-bcd5-676b3bf371b3)
+
+![image](https://github.com/user-attachments/assets/0868a1c5-6839-4b21-ac88-71e2cc7e9a00)
+
+![image](https://github.com/user-attachments/assets/b852981d-9eea-4a5f-ac38-c7c9f22c2021)
+
+![image](https://github.com/user-attachments/assets/fd0e07e8-0648-4759-b6fe-717d3e591970)
+
+![image](https://github.com/user-attachments/assets/64e8f0d4-9800-4c63-98f7-f2eaae52591e)
+
+![image](https://github.com/user-attachments/assets/a98ad719-298c-449a-a695-c1eb28bd00c8)
+
+![image](https://github.com/user-attachments/assets/4ef0806c-300c-421f-a068-e289e744396c)
+
+![image](https://github.com/user-attachments/assets/948691b0-1eaa-4eb8-b9df-e158ef6e8d02)
+
+![image](https://github.com/user-attachments/assets/73de5f97-f024-4c9c-8dc0-4187179516c8)
+
+![image](https://github.com/user-attachments/assets/b01564cb-e03d-4902-a992-061445a37a5f)
+
+
+
+
+![image](https://github.com/user-attachments/assets/1cb627bd-a60e-45e5-af93-219000323a6c)
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/bd75df7d-4ca1-4d41-882f-f296cf399070)
+
+
+
+
+
+
+
+ 
