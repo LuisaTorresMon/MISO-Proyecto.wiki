@@ -12,7 +12,7 @@
 * [Objetivos, restricciones y requisitos de calidad](Objetivos,-restricciones-y-requisitos-de-calidad)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EUDoMc40XvlGmXbgw1MD9XsBTEBoUZROHjRdY0ptdZ9vbA?e=Rv49e4)
 * [Visión de arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/k_maldonadod_uniandes_edu_co/Een1pcO4akRAqigzREbgI_sBiud4715XUl3V-hq7IwHMeg?e=qeOlY6)
-* [Escenarios de calidad]()
+* [Escenarios de calidad](Escenarios-de-calidad)
 * [Historias de usuario]()
 * [Refinamiento de la estrategia de pruebas]()
 * [Frameworks y ambientes](Frameworks-y-ambientes)
