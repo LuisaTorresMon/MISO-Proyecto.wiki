@@ -1,4 +1,4 @@
-## atributos de calidad (ASR)
+## Atributos de calidad (ASR)
 
 |Atributo de calidad|Situación en que aplica este atributo de calidad|
 |:----|:----|
@@ -44,3 +44,18 @@
 ![image](https://github.com/user-attachments/assets/73de5f97-f024-4c9c-8dc0-4187179516c8)
 
 ![image](https://github.com/user-attachments/assets/b01564cb-e03d-4902-a992-061445a37a5f)
+
+## Priorización de ASR
+
+A continuación, se encuentra la priorización de los asr tanto en forma de árbol, como de manera secuencial, la priorización está dada de la siguiente forma.
+(A, A): Prioritario para el stakeholder, Prioritario para el equipo de arquitectura
+(M, A): Nivel medio para el stakeholder, Prioritario para el equipo de arquitectura
+
+![image](https://github.com/user-attachments/assets/61dbbfa6-1e64-462c-b402-0dcffbb78ac8)
+
+![image](https://github.com/user-attachments/assets/644a8dd9-1a60-4bd3-b905-fcb6faf4d532)
+
+![image](https://github.com/user-attachments/assets/7ec8870d-c88c-46f5-b3db-f7cea88d7dec)
+
+
+
