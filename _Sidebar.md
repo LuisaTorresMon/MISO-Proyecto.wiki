@@ -10,7 +10,7 @@
 * [Acta de constitución](Acta-de-constitución-del-proyecto)
 * [Documento del alcance](Documento-del-alcance)
 * [Objetivos, restricciones y requisitos de calidad](Objetivos,-restricciones-y-requisitos-de-calidad)
-* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EUDoMc40XvlGmXbgw1MD9XsBTEBoUZROHjRdY0ptdZ9vbA?e=Rv49e4)
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/ETvDEjpamKdLi81B1O62cK8BoIDV_R-kdCrrxEDA-fLbtw?e=jC1f4E)
 * [Visión de arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/k_maldonadod_uniandes_edu_co/Een1pcO4akRAqigzREbgI_sBiud4715XUl3V-hq7IwHMeg?e=qeOlY6)
 * [Escenarios de calidad](Escenarios-de-calidad)
 * [Historias de usuario](https://proyecto-grupo-19.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
