@@ -16,9 +16,9 @@
 * [Historias de usuario](https://proyecto-grupo-19.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
 * [Refinamiento de la estrategia de pruebas - Semana 3](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/ETxqWO6xKSJKjexg2qkA3YIBdsa6l_GP54ae9PhN_1zQHw?e=ZeNJ6D)
 * [Frameworks y ambientes](Frameworks-y-ambientes)
-* [Modelos de arquitectura]()
-* [Refinamiento de la estrategia de pruebas - Semana 4]()
-* [Diseño de los experimentos]()
+* [Modelos de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EYYuggKqCxFLkAlGEKCElDwBcLtHOn2vw18T2hqxXzqqNA?e=bWtM8l)
+* [Refinamiento de la estrategia de pruebas - Semana 4](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/ETvDEjpamKdLi81B1O62cK8BoIDV_R-kdCrrxEDA-fLbtw?e=DrdDVR)
+* [Diseño de los experimentos](https://uniandes-my.sharepoint.com/:p:/g/personal/k_maldonadod_uniandes_edu_co/EUxYLENoUa9MoK7HL7_1yTQBvzOqD-EM28FmdVQoumii1g?e=DfFy9m)
 ----------
 ### Videos
 * [Semana 1](https://uniandes.voicethread.com/myvoice/thread/28576589/162033650)
