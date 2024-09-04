@@ -19,9 +19,13 @@
 * [Modelos de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/k_maldonadod_uniandes_edu_co/EYYuggKqCxFLkAlGEKCElDwBcLtHOn2vw18T2hqxXzqqNA?e=bWtM8l)
 * [Refinamiento de la estrategia de pruebas - Semana 4](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/ETvDEjpamKdLi81B1O62cK8BoIDV_R-kdCrrxEDA-fLbtw?e=DrdDVR)
 * [Diseño de los experimentos](https://uniandes-my.sharepoint.com/:p:/g/personal/k_maldonadod_uniandes_edu_co/EUxYLENoUa9MoK7HL7_1yTQBvzOqD-EM28FmdVQoumii1g?e=DfFy9m)
+* [Refinamiento de los modelos de arquitectura - semana 5]()
+* [Refinamiento de la estrategia de pruebas - semana 5]()
+* [Refinamiento de los diseños de los experimentos - semana 5]()
 ----------
 ### Videos
 * [Semana 1](https://uniandes.voicethread.com/myvoice/thread/28576589/162033650)
 * [Semana 2](https://uniandes.voicethread.com/myvoice/thread/28632537/162373321)
 * [Semana 3](https://uniandes.voicethread.com/myvoice/thread/28810266/162692328)
 * [Semana 4](https://uniandes.voicethread.com/myvoice/thread/28902913/163074853)
+* [Semana 5]()
