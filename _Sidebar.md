@@ -22,6 +22,9 @@
 * [Refinamiento de los modelos de arquitectura - semana 5](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/EXJn9NWUnX5HurqBxicm-FkBcpxHz4p867nHlKQroo5fvw?e=ZgbVuc)
 * [Refinamiento de la estrategia de pruebas - semana 5](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/ETvDEjpamKdLi81B1O62cK8BoIDV_R-kdCrrxEDA-fLbtw?e=DrdDVR)
 * [Refinamiento de los diseños de los experimentos - semana 5](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/EYUgMykDfcRJuBBAUurcY5oBtT75GEp1qcKaSxDg87walA?e=rQh8Jg)
+* [Avance de la ejecución de los experimentos](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/ETvvOs2bxFlHlNnpTbrqorcB8noUqaeBlUn3EvsqL-hozw?e=Lh9FRO)
+* [Avance del prototipo web]()
+* [Avance del prototipo móvil]()
 ----------
 ### Videos
 * [Semana 1](https://uniandes.voicethread.com/myvoice/thread/28576589/162033650)
@@ -29,3 +32,4 @@
 * [Semana 3](https://uniandes.voicethread.com/myvoice/thread/28810266/162692328)
 * [Semana 4](https://uniandes.voicethread.com/myvoice/thread/28902913/163074853)
 * [Semana 5](https://uniandes.voicethread.com/myvoice/thread/28958024)
+* [Semana 6]()
