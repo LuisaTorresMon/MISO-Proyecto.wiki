@@ -27,7 +27,7 @@
 * [Avance del prototipo móvil]()
 ----------
 ### Historias de usuario
-[Backlog]()
+[Backlog](https://github.com/LuisaTorresMon/MISO-Proyecto/wiki/Baklog)
 ### Videos
 * [Semana 1](https://uniandes.voicethread.com/myvoice/thread/28576589/162033650)
 * [Semana 2](https://uniandes.voicethread.com/myvoice/thread/28632537/162373321)
