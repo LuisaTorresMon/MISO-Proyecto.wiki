@@ -1,9 +1,3 @@
-### Listado de historias de usuario
-
-En esta sección podrás encontrar el listado de las historias de usuario , en cada una se encuentra el usuario autor, para acceder al detalle de cada una junto con su revisión hacer click en el código de cada historia, esta redieccionara al detalle de cada una con su revisión.
-
-Link backlog jira: [Link backlog jira](https://proyecto-grupo-19.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog?epics=visible)
-
 ### Historias de usuario
 |Código|Nombre|Descripción|Detalla|
 |:----|:----|:----|:----|
