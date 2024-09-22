@@ -17,3 +17,7 @@
 |Código|Nombre|Descripción|Detalla|
 |:----|:----|:----|:----|
 |[HU90](https://github.com/LuisaTorresMon/MISO-Proyecto/wiki/HU90)|Iniciar sesión|Como usuario, quiero poder iniciar sesión con mis credenciales de manera segura, para acceder a todas las funcionalidades y datos personalizados disponibles en la plataforma. Esta HU es necesaria, porque es la puerta de entrada a las funcionalidades del cliente|@jaromerog12
+|[HU93](https://github.com/LuisaTorresMon/MISO-Proyecto/wiki/HU90)|Registro incidencias manuales|Como usuario, quiero registrar las incidencias en un formulario desde la app móvil para garantizar que toda la información relevante esté documentada y pueda ser gestionada adecuadamente|@VCastanedap
+
+
+
