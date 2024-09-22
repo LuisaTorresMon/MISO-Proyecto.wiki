@@ -1,4 +1,3 @@
-![image](https://github.com/user-attachments/assets/181877e9-751e-4061-ba30-169e6a050879)
 ## WEB
 
 ### Historias de usuario
