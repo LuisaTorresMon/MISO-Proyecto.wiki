@@ -6,4 +6,4 @@
 
 [Sprint 2]()
 
-[Sprint 3]()
+[Sprint 3](https://github.com/LuisaTorresMon/MISO-Proyecto/wiki/Sprint-3)
