@@ -23,8 +23,8 @@
 * [Refinamiento de la estrategia de pruebas - semana 5](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/ETvDEjpamKdLi81B1O62cK8BoIDV_R-kdCrrxEDA-fLbtw?e=DrdDVR)
 * [Refinamiento de los diseños de los experimentos - semana 5](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/EYUgMykDfcRJuBBAUurcY5oBtT75GEp1qcKaSxDg87walA?e=rQh8Jg)
 * [Avance de la ejecución de los experimentos](https://uniandes-my.sharepoint.com/:b:/g/personal/k_maldonadod_uniandes_edu_co/ETvvOs2bxFlHlNnpTbrqorcB8noUqaeBlUn3EvsqL-hozw?e=Lh9FRO)
-* [Avance del prototipo web]()
-* [Avance del prototipo móvil]()
+* [Avance del prototipo web](https://www.figma.com/design/DVJWsrWUphxoQtba93qIo6/ABCallWeb?m=auto&t=lLpW3KVLWCsbenEQ-1)
+* [Avance del prototipo móvil](https://www.figma.com/design/9KKzyKFq6H0hv6lYQOV88i/ABCallMovil?m=auto&t=p54vJFG5YRaO8Lbl-1)
 ----------
 ### Historias de usuario
 [Backlog](https://github.com/LuisaTorresMon/MISO-Proyecto/wiki/Baklog)
@@ -34,4 +34,4 @@
 * [Semana 3](https://uniandes.voicethread.com/myvoice/thread/28810266/162692328)
 * [Semana 4](https://uniandes.voicethread.com/myvoice/thread/28902913/163074853)
 * [Semana 5](https://uniandes.voicethread.com/myvoice/thread/28958024)
-* [Semana 6]()
+* [Semana 6](https://uniandes.voicethread.com/myvoice/thread/29012295/163561221)
