@@ -35,3 +35,4 @@
 * [Semana 4](https://uniandes.voicethread.com/myvoice/thread/28902913/163074853)
 * [Semana 5](https://uniandes.voicethread.com/myvoice/thread/28958024)
 * [Semana 6](https://uniandes.voicethread.com/myvoice/thread/29012295/163561221)
+* [Semana 7](https://uniandes.voicethread.com/myvoice/thread/29078330/163785600)
