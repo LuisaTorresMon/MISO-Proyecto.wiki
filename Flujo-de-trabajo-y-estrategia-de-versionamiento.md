@@ -1,4 +1,4 @@
-Ramas
+## Ramas
 
 | Nombre rama | Propósito |
 | --- | --- |
@@ -9,7 +9,7 @@ Ramas
 | feature/\<\<nombre\_rama\>\> | Crear funcionalidades en la aplicación |
 | release/\<\<version\_app\>\> | Será la que tendrá la versión que será desplegada como candidata |
 
-Acuerdos
+## Acuerdos
 
 | Acción | Quién | Cuándo | Dónde |
 | --- | --- | --- | --- |
@@ -26,6 +26,6 @@ Acuerdos
 | Mezclar ramas tipo bugfix con develop | Todos | Solo se podrá mezclar mediante un pull request, el cual debe ser revisado y aprobado por el equipo y haber pasado el CI | Sobre el repositorio|
 | Mezclar ramas tipo feature con develop | Todos | Solo se podrá mezclar mediante un pull request, el cual debe ser revisado y aprobado por el equipo y haber pasado el CI | Sobre el repositorio|
 
-Diagrama
+## Diagrama
 
 ![flujo de trabajo proyecto](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Backend-Grupo04/assets/123959005/299ef0d1-970e-4baf-adf1-f354099815bb)
